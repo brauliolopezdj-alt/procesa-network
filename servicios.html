@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios - Procesa Network</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+  body{color:#ffffff;background:#05111d; overflow-x: hidden; font-size: 14px;}
+  
+  @keyframes logoGlow {
+    0% { text-shadow: 0 0 5px rgba(0, 188, 212, 0.4); }
+    50% { text-shadow: 0 0 15px rgba(0, 188, 212, 0.9); }
+    100% { text-shadow: 0 0 5px rgba(0, 188, 212, 0.4); }
+  }
+
+  header{
+    position:fixed; width:100%; padding:15px 30px; display:flex; 
+    justify-content:space-between; align-items:center; z-index:1000;
+    background: rgba(10, 37, 64, 0.85); backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0, 188, 212, 0.3);
+  }
+  .logo-wrapper { display: flex; align-items: center; gap: 8px; }
+  .logo-icon { font-size: 18px; color: #00bcd4; filter: drop-shadow(0 0 5px #00bcd4); }
+  .logo-text{
+    font-weight:800; font-size:18px; letter-spacing: 1px;
+    background: linear-gradient(to right, #ffffff, #00bcd4);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    animation: logoGlow 3s infinite ease-in-out;
+  }
+
+  .exit-btn{
+    position:fixed; top:20px; right:20px; width:45px; height:45px; 
+    background:rgba(255, 255, 255, 0.1); border: 1px solid rgba(0, 188, 212, 0.4); 
+    border-radius: 50%; display: flex; justify-content: center; 
+    align-items: center; color: #00bcd4; text-decoration: none; z-index: 2000; transition: 0.3s;
+  }
+  .exit-btn:hover{ background: rgba(0, 188, 212, 0.2); transform: scale(1.1); }
+
+  .header-icon-container {text-align: center; padding-top: 140px; margin-bottom: 20px;}
+  .main-icon-top {font-size: 50px; color: #00bcd4; filter: drop-shadow(0 0 15px rgba(0,188,212,0.4)); margin-bottom: 15px;}
+  
+  .hero-s{ text-align:center; margin-bottom: 40px; padding: 0 20px;}
+  .s-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px; max-width:1100px; margin:auto; padding:0 20px 40px;}
+  
+  .s-card{
+    background:rgba(255,255,255,0.03); padding:30px; border-radius:20px; 
+    border:1px solid rgba(0, 188, 212, 0.1); transition: 0.4s ease;
+  }
+  .s-card:hover{ border-color:#00bcd4; transform: translateY(-5px); background:rgba(0,188,212,0.05); }
+  .s-card i{ font-size: 28px; color: #00bcd4; margin-bottom: 20px; display: block; }
+  .s-card h3{ color:#fff; margin-bottom:15px; font-size: 18px; border-left: 3px solid #00bcd4; padding-left: 10px; }
+  .s-card ul{ list-style:none; }
+  .s-card li{ font-size:13px; margin-bottom:10px; opacity:0.8; display: flex; align-items: center; gap: 8px; }
+  .s-card li::before{ content: '›'; color: #00bcd4; font-weight: bold; }
+
+  .cta-tailor { 
+    max-width: 1100px; margin: 20px auto 80px; padding: 40px; 
+    background: linear-gradient(90deg, rgba(0,188,212,0.1), transparent); 
+    border-radius: 20px; border: 1px dashed rgba(0,188,212,0.3); text-align: center; 
+  }
+  .btn-small { 
+    display: inline-block; padding: 12px 25px; background: #00bcd4; 
+    color: #05111d; text-decoration: none; border-radius: 50px; 
+    font-weight: 700; margin-top: 20px; transition: 0.3s; 
+  }
+  .btn-small:hover { background: #fff; }
+</style>
+</head>
+<body>
+
+<a href="index.html" class="exit-btn"><i class="fas fa-times"></i></a>
+
+<header>
+  <div class="logo-wrapper">
+    <i class="fas fa-network-wired logo-icon"></i>
+    <div class="logo-text">PROCESA NETWORK</div>
+  </div>
+</header>
+
+<div class="header-icon-container">
+  <i class="fas fa-cubes main-icon-top"></i>
+</div>
+
+<section class="hero-s">
+  <h1>Portafolio de <span style="color:#00bcd4;">Soluciones</span></h1>
+  <p style="opacity: 0.6;">Infraestructura diseñada para la continuidad de su negocio.</p>
+</section>
+
+<div class="s-grid">
+  <div class="s-card">
+    <i class="fas fa-shield-virus"></i>
+    <h3>Ciberseguridad</h3>
+    <ul><li>EDR / MDR 24x7</li><li>Zero Trust Architecture</li><li>Anti-Ransomware</li></ul>
+  </div>
+
+  <div class="s-card">
+    <i class="fas fa-cloud"></i>
+    <h3>Cloud Services</h3>
+    <ul><li>Estrategia Azure / AWS</li><li>Nube Híbrida Procesa</li><li>Disaster Recovery</li></ul>
+  </div>
+
+  <div class="s-card">
+    <i class="fas fa-server"></i>
+    <h3>Data Center</h3>
+    <ul><li>Infraestructura HCI</li><li>Almacenamiento SAN/NAS</li><li>Networking & SDN</li></ul>
+  </div>
+
+  <div class="s-card">
+    <i class="fas fa-brain"></i>
+    <h3>IA & Analítica</h3>
+    <ul><li>Generative AI (GenAI)</li><li>Modernización de Datos</li><li>Business Intelligence</li></ul>
+  </div>
+
+  <div class="s-card">
+    <i class="fas fa-headset"></i>
+    <h3>Managed Services</h3>
+    <ul><li>Monitoreo NOC 24/7</li><li>Mesa de Ayuda</li><li>Ingeniería On-Site</li></ul>
+  </div>
+</div>
+
+<div class="cta-tailor">
+  <h3>¿Necesita una solución específica?</h3>
+  <p style="opacity:0.7; margin-top:10px;">Diseñamos arquitectura tecnológica a la medida de sus objetivos de negocio.</p>
+  <a href="contacto.html" class="btn-small">Hablar con un Especialista</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros - Procesa Network</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+  body{color:#ffffff;background:#05111d; overflow-x: hidden; font-size: 14px;}
+  
+  /* ANIMACIÓN LOGO ENCENDIDO */
+  @keyframes logoGlow {
+    0% { text-shadow: 0 0 5px rgba(0, 188, 212, 0.4); }
+    50% { text-shadow: 0 0 15px rgba(0, 188, 212, 0.9); }
+    100% { text-shadow: 0 0 5px rgba(0, 188, 212, 0.4); }
+  }
+
+  header{
+    position:fixed; width:100%; padding:15px 30px; display:flex; 
+    justify-content:space-between; align-items:center; z-index:1000;
+    background: rgba(10, 37, 64, 0.85); backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0, 188, 212, 0.3);
+  }
+  .logo-wrapper { display: flex; align-items: center; gap: 8px; }
+  .logo-icon { font-size: 18px; color: #00bcd4; filter: drop-shadow(0 0 5px #00bcd4); }
+  .logo-text{
+    font-weight:800; font-size:18px; letter-spacing: 1px;
+    background: linear-gradient(to right, #ffffff, #00bcd4);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    animation: logoGlow 3s infinite ease-in-out;
+  }
+
+  .exit-btn{
+    position:fixed; top:20px; right:20px; width:45px; height:45px; 
+    background:rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 188, 212, 0.4); border-radius: 50%; 
+    display: flex; justify-content: center; align-items: center; 
+    color: #00bcd4; text-decoration: none; z-index: 2000; transition: 0.3s; font-size: 20px;
+  }
+  .exit-btn:hover{ background: rgba(0, 188, 212, 0.2); transform: scale(1.1); }
+
+  .nosotros-hero{padding: 140px 20px 60px; max-width: 1000px; margin: auto;}
+  
+  .brand-logo-container{ text-align: center; margin-bottom: 40px; }
+  .main-logo{ width: 100px; filter: drop-shadow(0 0 15px rgba(0,188,212,0.4)); }
+  
+  .glass-card{ 
+    background: rgba(255, 255, 255, 0.03); 
+    padding: 45px; border-radius: 30px; 
+    border: 1px solid rgba(0, 188, 212, 0.2); 
+    line-height: 1.6;
+  }
+  
+  .badge{ 
+    display: inline-block; background: #00bcd4; color: #05111d; 
+    padding: 6px 18px; border-radius: 50px; font-weight: 800; 
+    font-size: 11px; margin-bottom: 25px; text-transform: uppercase;
+  }
+  
+  h2{font-size: 32px; margin-bottom: 25px; color: #fff;}
+  .highlight{color: #00bcd4; font-weight: 700;}
+  
+  .value-grid{ 
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px; margin-top: 40px; 
+  }
+  
+  .value-item{ 
+    background: rgba(255,255,255,0.02); padding: 25px; 
+    border-radius: 15px; border: 1px solid rgba(255,255,255,0.05); 
+    text-align: center; transition: 0.3s;
+  }
+  .value-item:hover { border-color: #00bcd4; background: rgba(0,188,212,0.05); }
+  .value-item i{ font-size: 24px; color: #00bcd4; margin-bottom: 15px; display: block; }
+  .value-item span { font-weight: 600; letter-spacing: 0.5px; }
+
+  @media (max-width: 768px) {
+    .nosotros-hero { padding-top: 100px; }
+    .glass-card { padding: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<a href="index.html" class="exit-btn"><i class="fas fa-times"></i></a>
+
+<header>
+  <div class="logo-wrapper">
+    <i class="fas fa-network-wired logo-icon"></i>
+    <div class="logo-text">PROCESA NETWORK</div>
+  </div>
+</header>
+
+<div class="nosotros-hero">
+  <div class="brand-logo-container">
+    <svg class="main-logo" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="40" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="5,5"/>
+      <path d="M30 50 L45 65 L70 35" fill="none" stroke="#00bcd4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </div>
+
+  <div class="glass-card">
+    <span class="badge">Trayectoria de Excelencia</span>
+    <h2>Liderando la <span class="highlight">Resiliencia Tecnológica</span></h2>
+    
+    <p style="margin-bottom: 20px; font-size: 16px; opacity: 0.9;">
+      Con más de <span class="highlight">29 años de trayectoria</span> (desde 1997), Procesa Network se ha consolidado como el aliado estratégico fundamental para empresas que buscan no solo digitalizarse, sino alcanzar una verdadera inmunidad operativa.
+    </p>
+    
+    <p style="opacity: 0.7;">
+      Nuestra filosofía se basa en la integración de arquitectura de hardware robusta con soluciones de software inteligente, garantizando que la infraestructura de nuestros clientes sea el motor de su crecimiento, no un límite.
+    </p>
+
+    <div class="value-grid">
+      <div class="value-item">
+        <i class="fas fa-handshake"></i>
+        <span>Alianzas Tier 1</span>
+      </div>
+      <div class="value-item">
+        <i class="fas fa-user-check"></i>
+        <span>Ingeniería Certificada</span>
+      </div>
+      <div class="value-item">
+        <i class="fas fa-shield-alt"></i>
+        <span>Continuidad Crítica</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

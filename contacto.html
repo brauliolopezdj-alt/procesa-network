@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - Procesa Network</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+  body{color:#ffffff;background:#05111d; overflow-x: hidden;}
+  
+  @keyframes logoGlow {
+    0% { text-shadow: 0 0 5px rgba(0, 188, 212, 0.4); }
+    50% { text-shadow: 0 0 15px rgba(0, 188, 212, 0.9); }
+    100% { text-shadow: 0 0 5px rgba(0, 188, 212, 0.4); }
+  }
+
+  header{
+    position:fixed; width:100%; padding:15px 30px; display:flex; 
+    justify-content:space-between; align-items:center; z-index:1000;
+    background: rgba(10, 37, 64, 0.85); backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0, 188, 212, 0.3);
+  }
+  .logo-wrapper { display: flex; align-items: center; gap: 8px; }
+  .logo-icon { font-size: 18px; color: #00bcd4; filter: drop-shadow(0 0 5px #00bcd4); }
+  .logo-text{
+    font-weight:800; font-size:18px; letter-spacing: 1px;
+    background: linear-gradient(to right, #ffffff, #00bcd4);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    animation: logoGlow 3s infinite ease-in-out;
+  }
+
+  .exit-btn{
+    position:fixed; top:20px; right:20px; width:45px; height:45px; 
+    background:rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); 
+    border: 1px solid rgba(0, 188, 212, 0.4); border-radius: 50%; 
+    display: flex; justify-content: center; align-items: center; 
+    color: #00bcd4; text-decoration: none; z-index: 2000; transition: 0.3s;
+  }
+  .exit-btn:hover{ background: rgba(0, 188, 212, 0.2); transform: scale(1.1); }
+
+  .contact-hero{ padding: 140px 20px 40px; text-align: center; }
+  
+  .contact-card{
+    max-width: 500px; margin: auto; 
+    background: rgba(255, 255, 255, 0.03); 
+    padding: 40px; border-radius: 30px; 
+    border: 1px solid rgba(0, 188, 212, 0.3);
+  }
+
+  /* ICONO DE INVERSIÓN RESTAURADO */
+  .investment-icon{ font-size: 50px; color: #00bcd4; margin-bottom: 20px; filter: drop-shadow(0 0 10px rgba(0,188,212,0.3)); }
+
+  h2{ margin-bottom: 20px; font-size: 24px; line-height: 1.2; }
+  input, textarea{
+    width:100%; padding:15px; margin:10px 0; border-radius:12px; 
+    background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color:white;
+  }
+  .btn-invest{
+    width:100%; padding:16px; background: #00bcd4; border:none; 
+    color:#05111d; border-radius:12px; font-weight:800; 
+    cursor:pointer; text-transform: uppercase; margin-top: 10px; transition: 0.3s;
+  }
+  .btn-invest:hover{ background: #fff; box-shadow: 0 0 20px rgba(0,188,212,0.4); }
+  
+  .coverage { max-width: 500px; margin: 30px auto; display: flex; justify-content: space-around; opacity: 0.6; font-size: 12px; }
+  .coverage-item { display: flex; align-items: center; gap: 10px; }
+</style>
+</head>
+<body>
+
+<a href="index.html" class="exit-btn"><i class="fas fa-times"></i></a>
+
+<header>
+  <div class="logo-wrapper">
+    <i class="fas fa-network-wired logo-icon"></i>
+    <div class="logo-text">PROCESA NETWORK</div>
+  </div>
+</header>
+
+<section class="contact-hero">
+  <div class="contact-card">
+    <i class="fas fa-chart-line investment-icon"></i>
+    <h2>Tu siguiente <span style="color:#00bcd4;">inversión estratégica</span></h2>
+    <form>
+      <input type="text" placeholder="Nombre completo">
+      <input type="email" placeholder="Correo Corporativo">
+      <textarea rows="4" placeholder="Cuéntanos sobre tu proyecto o necesidad técnica"></textarea>
+      <button type="submit" class="btn-invest">Iniciar Consultoría</button>
+    </form>
+  </div>
+  
+  <div class="coverage">
+    <div class="coverage-item"><i class="fas fa-map-marker-alt" style="color:#00bcd4;"></i> Sede México</div>
+    <div class="coverage-item"><i class="fas fa-globe-americas" style="color:#00bcd4;"></i> Cobertura Nacional</div>
+  </div>
+</section>
+
+</body>
+</html>
